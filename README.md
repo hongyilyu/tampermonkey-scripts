@@ -20,7 +20,7 @@ Userscripts for [Tampermonkey](https://www.tampermonkey.net/).
 
 With Tampermonkey installed, open the script on [Greasy Fork](https://greasyfork.org/en/scripts/609435-clean-bilibili-home-feed) and click Install.
 
-You can also install straight from GitHub: open the [raw script](https://github.com/hongyilyu/tampermonkey-scripts/raw/main/clean-bilibili-home-feed.user.js) and click Install.
+You can also install straight from GitHub: open the [raw script](https://github.com/hongyilyu/tampermonkey-scripts/raw/master/clean-bilibili-home-feed.user.js) and click Install.
 
 ## License
 
